@@ -80,7 +80,7 @@ export const portfolio = {
   resumeUrl: "/Rishi_Shrivastava_Resume.pdf",
 
   images: {
-    hero: "/images/profile.jpg",
+    hero: "/images/profile.png",
   },
 };
 
